@@ -1,4 +1,4 @@
-# Hi, I'm Toxzined 👋
+# Hi, I'm s7arco 👋
 
 ### Computer Science student | Python & Java Developer
 
