@@ -1,5 +1,18 @@
-## Hi there 👋
+# Hi, I'm Toxzined 👋
 
+### Computer Science student | Python & Java Developer
+
+- 🔭 Currently learning Java at university  
+- 🐍 Building projects to grow my portfolio  
+- 🎯 Interested in software engineering & problem solving  
+- 🚀 Always learning and improving  
+
+## Skills
+- **Languages:** Python, Java  
+- **Tools:** Git, GitHub, VS Code, IntelliJ  
+- **Interests:** Algorithms, automation, backend development  
+
+## Projects
 <!--
 **s7arco/s7arco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
