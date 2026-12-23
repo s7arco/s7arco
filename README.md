@@ -1,29 +1,21 @@
-# Hi, I'm s7arco 👋
+# Hi, I'm Marco
 
-### Computer Science student | Python & Java Developer
+I'm a second-year Computer Science student at the University of Surrey. I mostly write Python and Java, and I like backend work, automation and AI.
 
-- 🔭 Currently learning Java at university  
-- 🐍 Building projects to grow my portfolio  
-- 🎯 Interested in software engineering & problem solving  
-- 🚀 Always learning and improving  
-
-## Skills
-- **Languages:** Python, Java  
-- **Tools:** Git, GitHub, VS Code, IntelliJ  
-- **Interests:** Algorithms, automation, backend development  
+I'm looking for a software engineering placement starting in September 2027.
 
 ## Projects
-<!--
-**s7arco/s7arco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+**GameFinder** (Java, SQL)
+A REST API for looking up games and developers, with JUnit tests. It started as a group design project, and I was project manager for our team of six.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Vehicle Diagnostics Dashboard** (Python, Streamlit)
+Shows simulated OBD-II data, the kind a car's diagnostic port gives you. A finite state machine tracks the state of the car.
+
+## Skills
+
+Python, Java, SQL, Git, JUnit and Streamlit. I use VS Code and IntelliJ, and I'm currently practising Python and algorithms.
+
+## Contact
+
+[Message me on LinkedIn](https://www.linkedin.com/in/john-marco-bendana-a200a5341/)
